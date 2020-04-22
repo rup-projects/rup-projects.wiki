@@ -3,12 +3,14 @@ Welcome to the rup-projects wiki!
 
 Example asciidoc plantuml
 
-[ditaa, "ditaa-diagram"]
-----
-<snip>
-----
+[plantuml, diagram-classes, png]     
+....
+class BlockProcessor
+class DiagramBlock
+class DitaaBlock
+class PlantUmlBlock
 
-[ditaa, target="ditaa-diagram"]
-----
-<snip>
-----
+BlockProcessor <|-- DiagramBlock
+DiagramBlock <|-- DitaaBlock
+DiagramBlock <|-- PlantUmlBlock
+....
