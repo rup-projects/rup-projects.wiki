@@ -1,0 +1,14 @@
+Welcome to the rup-projects wiki!
+
+
+Example asciidoc plantuml
+
+[ditaa, "ditaa-diagram"]
+----
+<snip>
+----
+
+[ditaa, target="ditaa-diagram"]
+----
+<snip>
+----
