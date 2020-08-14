@@ -1,1 +1,4 @@
+https://raw.githubusercontent.com/plfgavilan/rup-projects/develop/documentation/analysisview/index.adoc[index.adoc]
+
+
 image::http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/plfgavilan/rup-projects/develop/documentation/analysisview/analysis.puml[Architecture Analisys]
