@@ -1,13 +1,2 @@
 http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/plantuml/plantuml-server/master/src/main/webapp/resource/test2diagrams.txt
 
-
-
-http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/plantuml/plantuml-server/master/src/main/webapp/resource/test2diagrams.txt[asasdfds]
-
-
-image::http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/plantuml/plantuml-server/master/src/main/webapp/resource/test2diagrams.txt[sdf]
-
-image::https://github.com/plfgavilan/rup-projects/blob/develop/documentation/analysisview/index.adoc[asdfasdf]
-
-
-image::http://localhost:63342/ead61b63-b0a6-4ff2-a49a-86be75ccfd1a/source?file=%2Fmedia%2Fpedro%2Fdata-projects%2Fpersonal-workspace%2Frup-projects%2Fdocumentation%2Fanalysisview%2Findex.adoc&mac=XMu0/qdAid/Aj1LY5lFWUhXNSauyDkVu3i1Ron/jD1c=&projectUrl=%2Fmedia%2Fpedro%2Fdata-projects%2Fpersonal-workspace%2Frup-projects[adfasdf]
