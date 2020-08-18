@@ -1,4 +1,3 @@
-https://github.com/plfgavilan/rup-projects/blob/develop/documentation/usecasesview/userinterfaces/WebMap.svg[Webmap]
 
 image::https://github.com/plfgavilan/rup-projects/blob/develop/documentation/usecasesview/userinterfaces/WebMap.svg[webmap]
 
