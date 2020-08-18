@@ -1,4 +1,4 @@
-image::http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/plfgavilan/rup-projects/develop/documentation/usecasesview/userinterfaces/WebMap.puml[]
+https://github.com/plfgavilan/rup-projects/blob/develop/documentation/usecasesview/userinterfaces/WebMap.svg[Webmap]
 
 
 image::http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/plfgavilan/rup-projects/develop/documentation/analysisview/analysis.puml[Architecture Analisys]
