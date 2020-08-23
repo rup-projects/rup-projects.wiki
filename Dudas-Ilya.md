@@ -2,7 +2,7 @@
 
 [colaboradores en diagramas de analisis](#duda3)
 
-[Drag&Drop diagrama analisis](#duda3)
+[Drag&Drop diagrama analisis](#duda4)
 
 
 
