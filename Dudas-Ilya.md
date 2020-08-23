@@ -33,6 +33,10 @@
 <img src="https://user-images.githubusercontent.com/16058725/90982705-2ac37200-e569-11ea-8ef7-0ac6e2bf74f5.png" width="35%" height="35%" alt="some_text">
 
 
+
+***
+
+
 ### duda2
 
 ¿En los diagramas de colaboracion : ejemplo modelo Discipline optione sus Actividades, seria Discipline --> ActivityDAO? o Discipline --> Activity  : getActivities()
@@ -51,6 +55,10 @@ Mi forma de interpretarlo es que el modelo Iteración lanza un mensaje getDiscip
 ![image](https://user-images.githubusercontent.com/16058725/90978598-5174af00-e54f-11ea-8521-c0bf929b5555.png)
 
 
+
+***
+
+
 ### duda3
 
 ¿En los diagramas de colaboracion : si un caso de uso tiene include otra subsecuencia, hay que especificar los mensajes que lanza esa subseccuencia?
@@ -60,6 +68,10 @@ Aqui se pone el colaborador y y ya esta
 
 Mi idea es hacer algo similar : 
 ![image](https://user-images.githubusercontent.com/16058725/90978739-49693f00-e550-11ea-9483-00374d359d5b.png)
+
+
+
+***
 
 
 ### duda4
@@ -72,6 +84,10 @@ Mi idea es hacer algo similar :
 * Propuesta donde la vista no conoce al modelo, reutilizando el assignActivityToMember() que trabaja con los IDs.
 * Mi duda es siendo Drag&Drop, en este diagrama habria que añadir todos los mensajes que lanza la vista IterationView para poder pintar ese dashboard() ?
 ![image](https://user-images.githubusercontent.com/16058725/90981756-1b412a80-e563-11ea-818d-4a0d1b3e7d9e.png)
+
+
+***
+
 
 ### duda5
 
