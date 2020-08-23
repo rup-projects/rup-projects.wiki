@@ -6,6 +6,8 @@
 
 [Drag&Drop diagrama analisis](#duda4)
 
+[subsecuencia OpenIteration VS showIteration](#duda5)
+
 ### duda1
 
 * ¿Sigue correcta la especificacion de caso de uso, respecto a las interfaces UI y el flujo del usuario si: ?
@@ -67,4 +69,25 @@ Mi idea es hacer algo similar :
 * Mi duda es siendo Drag&Drop, en este diagrama habria que añadir todos los mensajes que lanza la vista IterationView para poder pintar ese dashboard() ?
 ![image](https://user-images.githubusercontent.com/16058725/90981756-1b412a80-e563-11ea-818d-4a0d1b3e7d9e.png)
 
+### duda5
+
+Tenemos el caso de uso OpenIteration, que se encarga de preguntar al usuario que casos de uso quiere que tenga esa iteracion si se abre por primera vez, o mostrar la informacion de la iteración. 
+
+<img src="https://user-images.githubusercontent.com/16058725/90983298-55172e80-e56d-11ea-89c5-4d8b68066c6b.png" width="50%" height="50%" alt="some_text">
+
+<img src="https://user-images.githubusercontent.com/16058725/90983328-85f76380-e56d-11ea-817f-5040c473fab7.png" width="25%" height="25%" alt="some_text">
+
+* Si despues de los casos de uso assignActivity, CloseActivity, SplitActivity, tenemos que volver a pintar la iteración al final. 
+Si reutilizamos el caso de uso OpenIteration
+
+<img src="https://user-images.githubusercontent.com/16058725/90983364-da9ade80-e56d-11ea-8da4-a8d17749cd5e.png" width="100%" height="100%" alt="some_text">
+
+* Si reutilizamos el caso de uso OpenIteration, lo que me chiria un poco es que aun que la otra parte del caso de uso nunca se ejecutaria, sigue estando alli, y eso significa que el controlador OpenIteration() va a tener metodos relacionados con seleccionarCasos de uso para la iteración que solo se usen desde una de las vistas. 
+
+* Si lo anterior es cierto, seria mejor crear una nueva subsecuencia que solo sea la parte de pintar la iteracion "showIteration" y que sea esa parte que se reutilice 
+
+<img src="https://user-images.githubusercontent.com/16058725/90983482-de7b3080-e56e-11ea-910b-4b7f12328a43.png" width="40%" height="100%" alt="some_text">
+
+<img src="https://user-images.githubusercontent.com/16058725/90983516-1a15fa80-e56f-11ea-8207-dfa5a67f435d.png" width="40%" height="40%" alt="some_text">
+<img src="https://user-images.githubusercontent.com/16058725/90983520-1da98180-e56f-11ea-82a6-6f66b3a19d20.png" width="40%" height="40%" alt="some_text">
 
