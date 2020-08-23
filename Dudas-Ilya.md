@@ -1,4 +1,5 @@
-[duda 3](#duda3)
+[Envio de menajes ente modelos](#duda2)
+[colaboradores en diagramas de analisis](#duda3)
 
 
 ### duda2
