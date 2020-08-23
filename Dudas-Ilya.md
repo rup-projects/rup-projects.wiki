@@ -8,6 +8,10 @@
 
 [subsecuencia OpenIteration VS showIteration](#duda5)
 
+
+***
+
+
 ### duda1
 
 * ¿Sigue correcta la especificacion de caso de uso, respecto a las interfaces UI y el flujo del usuario si: ?
