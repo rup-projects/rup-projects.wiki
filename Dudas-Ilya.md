@@ -2,6 +2,9 @@
 
 [colaboradores en diagramas de analisis](#duda3)
 
+[Drag&Drop diagrama analisis](#duda3)
+
+
 
 ### duda2
 
@@ -31,5 +34,16 @@ Aqui se pone el colaborador y y ya esta
 Mi idea es hacer algo similar : 
 ![image](https://user-images.githubusercontent.com/16058725/90978739-49693f00-e550-11ea-9483-00374d359d5b.png)
 
+
+### duda4
+
+* Si la vista conoce a la actividad que información obtiene de ella? 
+* Tambien si pasamos el memberID al controlador en que momento se lo asignamos a la actividad, para posteriormente hacer el patch() 
+* Si al controldador le pasamos el activityId, cuando recupera el modelo activity correspondiente a ese id, para poder pasarselo al patch()
+![image](https://user-images.githubusercontent.com/16058725/90981810-5f342f80-e563-11ea-8883-ce2de0af9f4f.png)
+
+* Propuesta donde la vista no conoce al modelo, reutilizando el assignActivityToMember() que trabaja con los IDs.
+* Mi duda es siendo Drag&Drop, en este diagrama habria que añadir todos los mensajes que lanza la vista IterationView para poder pintar ese dashboard() ?
+![image](https://user-images.githubusercontent.com/16058725/90981756-1b412a80-e563-11ea-818d-4a0d1b3e7d9e.png)
 
 
