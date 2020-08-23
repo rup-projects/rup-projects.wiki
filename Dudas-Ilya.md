@@ -1,3 +1,6 @@
+[duda 3](###duda3)
+
+
 ### duda2
 
 ¿En los diagramas de colaboracion : ejemplo modelo Discipline optione sus Actividades, seria Discipline --> ActivityDAO? o Discipline --> Activity  : getActivities()
@@ -14,3 +17,17 @@ Seria correcto que un Modelo Discipline lanzara mensajes a ActivityDAO para obte
 Mi forma de interpretarlo es que el modelo Iteración lanza un mensaje getDisciplines() para recuperar sus disciplines, y luego a cada Discipline le pediria los datos que necesitara. 
 
 ![image](https://user-images.githubusercontent.com/16058725/90978598-5174af00-e54f-11ea-8521-c0bf929b5555.png)
+
+
+### duda3
+
+¿En los diagramas de colaboracion : si un caso de uso tiene include otra subsecuencia, hay que especificar los mensajes que lanza esa subseccuencia?
+
+Aqui se pone el colaborador y y ya esta
+![image](https://user-images.githubusercontent.com/16058725/90978694-f0011000-e54f-11ea-9e70-e9479cc5efb3.png)
+
+Mi idea es hacer algo similar : 
+![image](https://user-images.githubusercontent.com/16058725/90978739-49693f00-e550-11ea-9483-00374d359d5b.png)
+
+
+
