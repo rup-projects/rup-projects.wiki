@@ -1,9 +1,30 @@
+[variaciones en interfaz cambio especificación](#duda1)
+
 [Envio de menajes ente modelos](#duda2)
 
 [colaboradores en diagramas de analisis](#duda3)
 
 [Drag&Drop diagrama analisis](#duda4)
 
+### duda1
+
+* ¿Sigue correcta la especificacion de caso de uso, respecto a las interfaces UI y el flujo del usuario si: ?
+
+* Si en la especificacion de caso de uso CloseActivity tenemos:
+
+<img src="https://user-images.githubusercontent.com/16058725/90982113-4dec2280-e565-11ea-8148-12798fcb0939.png" width="50%" height="50%" alt="some_text">
+
+* Si al final el flujo del usuario para closeActivity
+
+1. Posicionarse sobre la actividad a cerrar, click derecho sobre actividad
+2. Seleccionar en el menu que aparece entre varias opciones CloseActivity
+3. Aparece el dialogo para cerrar actividad
+
+<img src="https://user-images.githubusercontent.com/16058725/90982534-e4214800-e567-11ea-8fd6-2363f44ba031.png" width="50%" height="50%" alt="some_text">
+
+* ¿ Es un nuevo estado cuando se abre el menu con el click derecho desde el que permitimos diferentes acciones al usuario, que sin posicionarse en una actividad concreta no permitiamos? 
+
+<img src="https://user-images.githubusercontent.com/16058725/90982705-2ac37200-e569-11ea-8ef7-0ac6e2bf74f5.png" width="35%" height="35%" alt="some_text">
 
 
 ### duda2
