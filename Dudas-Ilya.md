@@ -85,6 +85,10 @@ Mi idea es hacer algo similar :
 * Mi duda es siendo Drag&Drop, en este diagrama habria que añadir todos los mensajes que lanza la vista IterationView para poder pintar ese dashboard() ?
 ![image](https://user-images.githubusercontent.com/16058725/90981756-1b412a80-e563-11ea-818d-4a0d1b3e7d9e.png)
 
+* Propuesta donde la vista si conoce el modelo, y me abstaigo de usar IDs. En la vista a Activity se le settea directamente el objeto miembro, y al controlador se le pasa ese objeto y este se encarga de actualizar esa actividad en la colección de Actividades. 
+
+![image](https://user-images.githubusercontent.com/16058725/91072007-29617a80-e639-11ea-85de-c20710a735d3.png)
+ 
 
 ***
 
