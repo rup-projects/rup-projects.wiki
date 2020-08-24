@@ -14,9 +14,9 @@
 
 ### duda1
 
-* ¿Sigue correcta la especificacion de caso de uso, respecto a las interfaces UI y el flujo del usuario si: ?
+* ¿Sigue siendo correcta la especificacion de caso de uso, respecto a las interfaces UI y el flujo del usuario si por ejemplo
 
-* Si en la especificacion de caso de uso CloseActivity tenemos:
+en la especificacion de caso de uso CloseActivity tenemos:
 
 <img src="https://user-images.githubusercontent.com/16058725/90982113-4dec2280-e565-11ea-8148-12798fcb0939.png" width="50%" height="50%" alt="some_text">
 
@@ -28,7 +28,7 @@
 
 <img src="https://user-images.githubusercontent.com/16058725/90982534-e4214800-e567-11ea-8fd6-2363f44ba031.png" width="50%" height="50%" alt="some_text">
 
-* ¿ Es un nuevo estado cuando se abre el menu con el click derecho desde el que permitimos diferentes acciones al usuario, que sin posicionarse en una actividad concreta no permitiamos? 
+* ¿ Se puede conciderar como un nuevo estado, cuando se abre el menu con el click derecho desde el que permitimos diferentes acciones al usuario, que sin posicionarse en una actividad concreta no permitiamos? 
 
 <img src="https://user-images.githubusercontent.com/16058725/90982705-2ac37200-e569-11ea-8ef7-0ac6e2bf74f5.png" width="35%" height="35%" alt="some_text">
 
@@ -39,7 +39,13 @@
 
 ### duda2
 
-¿En los diagramas de colaboracion : ejemplo modelo Discipline optione sus Actividades, seria Discipline --> ActivityDAO? o Discipline --> Activity  : getActivities()
+¿En los diagramas de colaboracion : ejemplo modelo **Discipline** recupera sus **Actividades**, seria 
+
+![image](https://user-images.githubusercontent.com/16058725/91075129-e229b880-e63d-11ea-804c-55d151d2b4da.png)
+
+![image](https://user-images.githubusercontent.com/16058725/91075513-7b58cf00-e63e-11ea-84ac-38cf668bd988.png)
+![image](https://user-images.githubusercontent.com/16058725/91075520-7e53bf80-e63e-11ea-9929-d8e6dece6640.png)
+
 
 En el ejemplo vemos que la vista quiere pintar los mensajes del chat, por eso mediante el modelo Chat accede a sus mensajes y hace un getMessages()
 
